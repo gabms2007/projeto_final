@@ -1,0 +1,39 @@
+=========================================
+RELATÓRIO FINAL DOS ENSAIOS
+=========================================
+
+ID: E-001
+Força: 2450.0 N
+Deslocamento: 1.2 mm
+Tensão: 48.74 MPa
+Deformação: 0.024
+Status: Classe B (Intermediário)
+-----------------------------------------
+ID: E-002
+Força: 3800.0 N
+Deslocamento: 1.8 mm
+Tensão: 75.6 MPa
+Deformação: 0.036
+Status: Classe B (Intermediário)
+-----------------------------------------
+ID: E-003
+Força: 4500.0 N
+Deslocamento: 2.1 mm
+Tensão: 89.52 MPa
+Deformação: 0.042
+Status: Classe A (Excelente)
+-----------------------------------------
+ID: E-004
+Força: 1200.0 N
+Deslocamento: 0.6 mm
+Tensão: 23.87 MPa
+Deformação: 0.012
+Status: Classe C (Frágil / Ajustar Lote)
+-----------------------------------------
+ID: E-005
+Força: 5100.0 N
+Deslocamento: 3.0 mm
+Tensão: 101.46 MPa
+Deformação: 0.06
+Status: Classe A (Excelente)
+-----------------------------------------
